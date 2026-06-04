@@ -1,0 +1,40 @@
+{
+  "name": "@padcom/formkit-custom-input-example",
+  "version": "0.0.1",
+  "description": "",
+  "keywords": [],
+  "author": "Matthias Hryniszak <padcom@gmail.com>",
+  "license": "MIT",
+  "scripts": {
+    "start": "npm run dev",
+    "dev": "vite",
+    "build": "vite build",
+    "build:watch": "vite build -w",
+    "preview": "vite build && vite preview"
+  },
+  "devDependencies": {
+    "@padcom/eslint-config-base": "0.11.0",
+    "@padcom/eslint-config-vue": "0.21.2",
+    "@padcom/nano-css-reset": "0.3.0",
+    "@padcom/tsconfig": "0.0.3",
+    "@padcom/vite-config-default": "0.11.0",
+    "@padcom/vite-config-vue": "0.14.1",
+    "@vueuse/core": "14.3.0",
+    "typescript": "5.9.3",
+    "vite": "^8",
+    "vue": "3.5.35",
+    "vue-i18n": "11.4.4"
+  },
+  "homepage": "https://github.com/padcom/formkit-custom-input-example#readme",
+  "bugs": {
+    "url": "https://github.com/padcom/formkit-custom-input-example/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/padcom/formkit-custom-input-example.git"
+  },
+  "dependencies": {
+    "@formkit/themes": "2.0.0",
+    "@formkit/vue": "2.0.0"
+  }
+}
